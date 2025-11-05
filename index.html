@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Life Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Daily Life Checker</h2>
+
+        <label for="mood">Mood</label>
+        <select id="mood">
+            <option value="happy">😊 Happy</option>
+            <option value="sad">😢 Sad</option>
+            <option value="tired">😴 Tired</option>
+            <option value="excited">🤩 Excited</option>
+        </select>
+
+        <label for="weather">Weather</label>
+        <select id="weather">
+            <option value="sunny">☀️ Sunny</option>
+            <option value="rainy">🌧️ Rainy</option>
+            <option value="cloudy">☁️ Cloudy</option>
+            <option value="cold">🥶 Cold</option>
+        </select>
+
+        <label for="time">Time</label>
+        <select id="time">
+            <option value="morning">🌄 Morning</option>
+            <option value="afternoon">🌞 Afternoon</option>
+            <option value="evening">🌆 Evening</option>
+            <option value="night">🌃 Night</option>
+        </select>
+
+        <button onclick="checkDailyLife()">Check My Day</button>
+        <div class="output" id="output"></div>
+        <div class="emoji" id="emoji"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

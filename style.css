@@ -1,0 +1,110 @@
+body {
+    font-family: 'poppins', sans-serif;
+    background: linear-gradient(135deg, #f8b500, #fceabb, #ff6a00);
+    background-size: 300% 300%;
+    animation: gradientMove 10s ease infinite;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.container {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    width: 280px;
+}
+
+select, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+}
+
+button {
+    background: linear-gradient(90deg, #ff6a00, #f8b500);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: trasnform .3s ease;
+}
+
+button :hover {
+    transform: scale(1.05);
+}
+
+.output {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.emoji {
+    font-size: 2rem;
+    margin-top: 10px;
+}
+
+/* ✨ Emoji Animations */
+@keyframes bounceIn {
+  0% { transform: scale(0.3); opacity: 0; }
+  50% { transform: scale(1.2); opacity: 1; }
+  70% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.emoji {
+  font-size: 2.5rem;
+  margin-top: 15px;
+  display: inline-block;
+}
+
+.animate-bounce {
+  animation: bounceIn 0.6s ease forwards;
+}
+
+.animate-fade {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* 🌟 Sparkle effect */
+.sparkle {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: radial-gradient(circle, #fff 0%, #ffd700 60%, transparent 100%);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: sparkleFloat 1s ease-out forwards;
+  opacity: 0.8;
+}
+
+@keyframes sparkleFloat {
+  from {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-30px) scale(0.5);
+    opacity: 0;
+  }
+}
